@@ -1,0 +1,37 @@
+spring:
+  application:
+    name: emailverif
+  web:
+    error:
+      include-message: always
+      include-binding-errors: always
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: emil de l'app
+    password: mot de pass de l'app
+    protocol: smtp
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+  datasource:
+    username: root
+    password: ""
+    #url: jdbc:postgresql://localhost:5432/registration
+    url: jdbc:mysql://localhost:3306/registration
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database: mysql
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        show_sql: true
+        format_sql: true
+
+app:
+  base-url: http://localhost:8080
